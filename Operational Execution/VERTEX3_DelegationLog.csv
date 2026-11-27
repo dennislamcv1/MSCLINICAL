@@ -1,0 +1,20 @@
+Staff Name,Role,Authorized Task,Visit Applicability
+Dr. Lawson,PI/Sub-I,Informed Consent,Screening
+Dr. Lawson,PI/Sub-I,Medical History Review,Screening
+Dr. Lawson,PI/Sub-I,Physical Exam,Screening
+Dr. Lawson,PI/Sub-I,Inclusion/Exclusion Review,Screening
+Dr. Patel,PI/Sub-I,Adverse Event Review,"Week 4, Week 8, Week 12, Week 16, Close-out"
+Dr. Patel,PI/Sub-I,Interim Efficacy Assessment,Week 12
+Sarah Coordinator,Coordinator,Vital Signs,"Screening, Enrollment, Week 4, Week 8, Week 12, Week 16, Close-out"
+Sarah Coordinator,Coordinator,Randomization,Enrollment
+Sarah Coordinator,Coordinator,Study Drug Dispensing,Enrollment
+Sarah Coordinator,Coordinator,Diary Card Instruction,Enrollment
+Sarah Coordinator,Coordinator,Concomitant Medication Review,"Week 4, Week 8, Week 12, Week 16"
+Sarah Coordinator,Coordinator,Study Drug Accountability,"Week 4, Week 8, Week 12, Week 16"
+Sarah Coordinator,Coordinator,Study Drug Accountability Final,Close-out
+Sarah Coordinator,Coordinator,Study Drug Return,Close-out
+J. Torres,Study Nurse,Fasting Glucose,Screening
+J. Torres,Study Nurse,HbA1c,"Screening, Week 4, Week 8, Week 12, Week 16"
+J. Torres,Study Nurse,Safety Labs,"Screening, Week 8, Week 16"
+J. Torres,Study Nurse,ECG,Screening
+J. Torres,Study Nurse,End of Study Labs,Close-out
