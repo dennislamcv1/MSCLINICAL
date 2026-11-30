@@ -1,0 +1,22 @@
+CARDIO-PROTECT Capstone - Module 2, Prompt 4: ALCOA+ Validation Report
+Dennis, Lead CRC, Community Medical Center | Protocol CP-201 v2.0
+Form reviewed: Pre-completed ALCOA+ Documentation Form v1.0 (CP-014-0027, Visit 2, 12-Jun-2025)
+
+Character count of the text to paste: 877/900 including spaces and line breaks (890 if line breaks count as 2)
+Paste everything between the lines below into the Prompt 4 text box.
+---------------------------------------------------------------
+Violation 1
+Principle violated: Attributable
+Field/entry: Section 1 Visit observation, "Observation" (BP 128/82 mmHg; no dizziness) has no recorder, date or time.
+Correction: The person who took the reading signs, dates and times the entry as a late entry, citing the source record.
+
+Violation 2
+Principle violated: Contemporaneous
+Field/entry: Section 2 AE Log, onset 09-Jun-2025 10:15 but entered 12-Jun-2025 14:20 with late-entry notation "None documented."
+Correction: Add a signed, dated late-entry note giving the reason for delay; record AEs when the site learns of them.
+
+Violation 3
+Principle violated: Original (also Legible)
+Field/entry: Section 4 Dose correction, 5 mg entry covered with correction fluid; 2.5 mg added with no initials, date or reason.
+Correction: Never obscure entries; strike once so 5 mg stays legible, then initial, date and explain the change.
+---------------------------------------------------------------

@@ -1,0 +1,19 @@
+CARDIO-PROTECT Capstone - Module 1 Planning Activity
+Dennis, Lead CRC, Community Medical Center
+
+TEXT BOX 1 - Scenario Comprehension (397/400 characters incl. spaces)
+CARDIO-PROTECT (Protocol CP-201 v2.0) is a Phase III, double-blind cardiovascular outcomes trial comparing the novel oral anticoagulant CPX-201 with standard-of-care apixaban to prevent recurrent VTE over 24 weeks. As lead CRC at Community Medical Center, I support PI Dr. Morgan. Before the SIV in two weeks, I must deliver the regulatory, study design/GCP and operational packages (Modules 2-4).
+
+TEXT BOX 2 - Integration Awareness (389/400 characters incl. spaces)
+1) Module 2's IRB approval (Protocol v2.0, expires 8 Jan 2027) and delegation log set the documents and staff Module 4 workflows may use. 2) Module 3's SoA review (visit windows, Week 24 endpoint) drives Module 4 visit tracking and data checks. 3) GCP items (24-h SAE reporting, IP accountability, PI oversight) recur in all three; each must cite protocol v2.0 and the same log task codes.
+
+---------------------------------------------------------------
+DOCUMENT INCONSISTENCIES TO RESOLVE BEFORE MODULES 2-4 (not part of the submission)
+1. Phase: scenario brief says Phase III; Protocol Synopsis title table says Phase IIb (~240 participants). Response 1 uses Phase III to match the scenario.
+2. IRB letter does not match the study: it approves "CARDIO301" (CARDIO-301, placebo-controlled, Stage 2 hypertension), IRB study CRB-2025-1184, for North Valley Clinical Research Center, Site 301-017, and includes a hypertension education handout. CARDIO-PROTECT is CP-201, CPX-201 vs apixaban for recurrent VTE at Community Medical Center. Only the protocol version/date (v2.0, 15 Dec 2025) and PI (Alex Morgan, MD) line up.
+3. Sponsor: scenario says Contoso Pharma Inc.; synopsis says CardioProtect Therapeutics; delegation log leaves sponsor and site blank.
+4. IRB approval period ends 8 Jan 2027, about five weeks from now; continuing review needs to be on the regulatory timeline.
+5. Delegation log tasks/visits do not match the SoA: HbA1c (13), weight (14) and questionnaires (11) are not in the SoA; log uses Week 16 and Close-out, while the SoA has Weeks 2, 18, 24 and a Week 28 follow-up.
+6. Visit timing for specific tasks differs: physical exam is Screening/Wk12/Close-out in the log vs Screening/Baseline/Wk8/Wk24 in the SoA; ECG is Screening/Wk12/Close-out in the log vs Screening/Baseline/Wk12/Wk24 in the SoA.
+7. No Sub-Investigator is on the log, so only the PI holds eligibility, PE, AE causality and dose decisions; the lead CRC is not listed; all signatures and dates are blank.
+8. Week 28 window: the SoA gives ±5 days, but the synopsis visit-window list stops at Week 24.
