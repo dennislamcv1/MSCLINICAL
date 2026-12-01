@@ -1,0 +1,3 @@
+This capstone let me practice a full site startup before day one. I now feel confident verifying consent forms element by element, building a visit calendar with protocol windows, and auditing the regulatory binder against ALCOA+. I practiced each task on real documents with planted errors, so I know to check every source against the protocol rather than trust it.
+
+[Character count: 366 of 400]

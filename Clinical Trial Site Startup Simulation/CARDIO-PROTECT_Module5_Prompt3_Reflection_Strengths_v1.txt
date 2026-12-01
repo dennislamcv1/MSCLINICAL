@@ -1,0 +1,3 @@
+My strongest component is the regulatory compliance checklist. I traced 25 checkpoints to Protocol CP-201 v2.0 and caught that the IRB letter and consent form described a different study. I applied ICH E6 GCP, IRB document control and ALCOA+ review most effectively. Cross-checking each source against the protocol let me flag gaps before the monitor would.
+
+[Character count: 357 of 400]
